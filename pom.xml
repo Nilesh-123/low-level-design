@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.lldprojects.design</groupId>
+    <artifactId>lowleveldesign</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>atm</module>
+        <module>blackjack</module>
+        <module>elevator</module>
+        <module>filesearch</module>
+        <module>grocerystore</module>
+        <module>movieticket</module>
+        <module>parkinglot</module>
+        <module>restaurant</module>
+        <module>shippinglocker</module>
+        <module>tictactoe</module>
+        <module>vendingmachine</module>
+    </modules>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <!-- Use JUnit Jupiter (JUnit 5) -->
+        <junit.jupiter.version>5.11.0</junit.jupiter.version>
+    </properties>
+
+    <dependencyManagement>
+        <!-- Declare common test dependencies once so that sub‑modules
+             inherit the versions.  Additional common dependencies can be
+             added here in the future. -->
+        <dependencies>
+            <dependency>
+                <groupId>org.junit.jupiter</groupId>
+                <artifactId>junit-jupiter</artifactId>
+                <version>${junit.jupiter.version}</version>
+                <scope>test</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <build>
+        <!-- No build plugins at the parent.  Individual modules define
+             compiler exclusions and test includes as needed. -->
+    </build>
+</project>
